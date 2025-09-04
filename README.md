@@ -1,8 +1,8 @@
-+-------------------------------------------+
-|					                                  |
-| UNDERCLICKER V1.0.1 by Mathéo ROBIN FAYET |
-|					                                  |
-+-------------------------------------------+
++------------------------------+
+|					                     |
+| UNDERCLICKER V1.0.1 by Mabin |
+|					                     |
++------------------------------+
 Bonjour, et bienvenue dans UNDERCLICKER !!!, Le premier clicker dans le thème de UNDERTALE pour vous aider dans UNDERTALE !!!
 Avant de lancer le jeux, je vous conseille de vous diriger dans le dossier autre et d'installer la police undertalefont.ttf
 pour une meilleur expérience et il vous faudra au minimum avoir sauvegarder 1 fois dans UNDERTALE
